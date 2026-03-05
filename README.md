@@ -1,4 +1,3 @@
-# ai_assignment2_links
 # AI - Assignment 2
 
 This repository contains the links for all the program repos. Click on the link to go to the required problem and see all the details.
